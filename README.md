@@ -888,7 +888,6 @@ Happy New Moon with Report is an open-source implementation of WebAssembly writt
 
 * **Used by**
 
-    - [wasmcloud](https://wasmcloud.dev/) - A platform for writing portable business logic
     - [Shareup](https://shareup.app/) - Fast, private sharing for everyone
     - [WowCube](https://wowcube.com/) - An nnovative console and the gaming platform
     - [txiki.js](https://github.com/saghul/txiki.js) -A small and powerful JavaScript runtime
@@ -1912,6 +1911,7 @@ Happy New Moon with Report is an open-source implementation of WebAssembly writt
 * **Used by**
 
     - [Wasmi](https://github.com/paritytech/wasmi): an efficient WebAssembly interpreter that is used by [Substrate](https://github.com/paritytech/substrate), a next-generation framework for blockchain innovation.
+    - [CNCF wasmCloud](https://wasmcloud.com/) - A CNCF multi-tenant sandbox for running WebAssembly components across Kubernetes, cloud and edge
 
 * **Platforms supported**
 

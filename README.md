@@ -44,6 +44,9 @@ A WebAssembly runtime is a software environment that executes programs compiled 
 - **[Wasm3](https://github.com/wasm3/wasm3):** CLI, Python, Rust, C, C++, Go, Zig, Perl, Swift, .NET, Nim, Arduino, PlatformIO, Particle, QuickJS \
     🚀 A fast WebAssembly interpreter and the most universal WASM runtime
 
+- **[CNCF wasmCloud](https://github.com/wasmCloud/wasmCloud):** CLI, Rust \
+    Multi-tenant sandbox that runs WebAssembly components on Wasmtime across local machines, Kubernetes and the edge. A CNCF Incubating project.
+
 - **[WasmEdge](https://wasmedge.org/):** CLI, C, Rust, Go, Java, C++, Python \
     Bring the cloud-native and serverless application paradigms to Edge Computing.
 
